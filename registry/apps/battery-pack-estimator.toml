@@ -1,3 +1,7 @@
+id = "battery-pack-estimator"
 name = "battery-pack-estimator"
-repo = "boyanpp-sudo/battery-pack-estimator"
-asset_pattern = "pack-estimator-windows-x64.exe"
+repository = "https://github.com/boyanpp-sudo/battery-pack-estimator"
+description = "2D battery pack layout and wiring visualizer built with Rust and egui."
+kind = "gui"
+gui = true
+binaries = ["pack-estimator"]
