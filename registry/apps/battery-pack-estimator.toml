@@ -1,0 +1,3 @@
+name = "battery-pack-estimator"
+repo = "boyanpp-sudo/battery-pack-estimator"
+asset_pattern = "pack-estimator-windows-x64.exe"
